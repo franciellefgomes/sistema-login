@@ -1,0 +1,107 @@
+body  {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: url("verde.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px;
+    width: 320px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00ff55;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.container h2 {
+    color: #00ff55;
+    text-shadow: 0 0 10px #00ff55;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #00ff55;
+    border-radius: 8px;
+    background: transparent;
+    color: #00ff55;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 10px #00ff55;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #00ff55;
+    color: #000;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 15px #00ff55;
+    transform: scale(1.05);
+}
+
+.login {
+    color: #00ff55;
+    font-size: 14px;
+}
+
+.login a {
+    color: #00ff55;
+    text-decoration: none;
+    text-shadow: 0 0 8px #00ff55;
+    transition: 0.3s;
+}
+
+.login a:hover {
+    text-shadow: 0 0 15px #00ff55;
+}
+.senha-box {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.senha-box input {
+    padding: 15px;
+    height: auto; 
+    width: 320px;
+}
+
+.toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.olho {
+    width: 20px;
+    height: 20px;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Criar Conta</h2>
+
+        <input type="text" placeholder="Nome completo">
+        <input type="email" placeholder="Email">
+       
+    <div class="senha-box">
+    <input id="senha" type="password" placeholder="Senha">
+    <span class="toggle" onclick="mostrarSenha('senha', this)">
+        <!-- Olho aberto -->
+        <svg class="olho" viewBox="0 0 24 24">
+            <path fill="#00ff55" d="M12 4.5C7 4.5 2.7 7.6 1 12c1.7 4.4 6 7.5 11 7.5s9.3-3.1 11-7.5c-1.7-4.4-6-7.5-11-7.5zM12 17c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z"/>
+        </svg>
+    </span>
+</div>
+
+<div class="senha-box">
+    <input id="confirmar" type="password" placeholder="Confirmar senha">
+    <span class="toggle" onclick="mostrarSenha('confirmar', this)">
+        <!-- Olho aberto -->
+        <svg class="olho" viewBox="0 0 24 24">
+            <path fill="#00ff55" d="M12 4.5C7 4.5 2.7 7.6 1 12c1.7 4.4 6 7.5 11 7.5s9.3-3.1 11-7.5c-1.7-4.4-6-7.5-11-7.5zM12 17c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z"/>
+        </svg>
+    </span>
+</div>
+
+        <button>Cadastrar</button>
+
+        <p class="login">
+            Já possui uma conta?
+            <a href="login.html">Entrar</a>
+        </p>
+        <script src="script.js"></script>
+    </div>
+
+</body>
+</html>
